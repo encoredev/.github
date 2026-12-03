@@ -1,1 +1,1 @@
-![Encore – Agentic development platform for your own cloud](header.png)
+**Encore lets AI agents ship to production safely, at scale, in your own cloud.**
